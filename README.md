@@ -42,12 +42,12 @@ Total: **16,810** lines of code across **49** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-10 | 0 | 0 | 0 | 0 | 0 | 0 |
-| last60d | 2026-10-11 | 0 | 0 | 1 | 0 | 0 | 1 |
-| 90d | 2026-09-11 | 0 | 0 | 1 | 0 | 1 | 1 |
-| last180d | 2026-06-13 | 0 | 6 | 1 | 3 | 2 | 5 |
-| 360d | 2025-12-15 | 0 | 10 | 1 | 5 | 4 | 13 |
-| last720d | 2024-12-20 | 0 | 14 | 1 | 7 | 9 | 33 |
+| 30d | 2026-11-11 | 0 | 0 | 0 | 0 | 0 | 0 |
+| last60d | 2026-10-12 | 0 | 0 | 1 | 0 | 0 | 1 |
+| 90d | 2026-09-12 | 0 | 0 | 1 | 0 | 1 | 1 |
+| last180d | 2026-06-14 | 0 | 3 | 1 | 2 | 2 | 5 |
+| 360d | 2025-12-16 | 0 | 10 | 1 | 5 | 4 | 13 |
+| last720d | 2024-12-21 | 0 | 14 | 1 | 7 | 9 | 33 |
 
 ## Improve this data
 
@@ -58,4 +58,4 @@ Install metadata for multitail lives in the [x-cmd/install](https://github.com/x
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261210.yml` · 2026-12-10T14:33:54Z._
+_Snapshot: `data/card/261211.yml` · 2026-12-11T15:08:38Z._
