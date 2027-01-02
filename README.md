@@ -42,12 +42,30 @@ Total: **16,810** lines of code across **49** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-12-02 | 0 | 0 | 0 | 0 | 0 | 1 |
-| last60d | 2026-11-02 | 0 | 0 | 0 | 0 | 0 | 1 |
-| 90d | 2026-10-03 | 0 | 0 | 1 | 0 | 0 | 2 |
-| last180d | 2026-07-05 | 0 | 3 | 1 | 2 | 1 | 6 |
-| 360d | 2026-01-06 | 0 | 6 | 1 | 4 | 4 | 9 |
-| last720d | 2025-01-11 | 0 | 14 | 1 | 6 | 9 | 35 |
+| 30d | 2026-12-03 | 0 | 0 | 0 | 0 | 0 | 1 |
+| last60d | 2026-11-03 | 0 | 0 | 0 | 0 | 0 | 1 |
+| 90d | 2026-10-04 | 0 | 0 | 1 | 0 | 0 | 2 |
+| last180d | 2026-07-06 | 0 | 3 | 1 | 2 | 1 | 6 |
+| 360d | 2026-01-07 | 0 | 6 | 1 | 4 | 4 | 9 |
+| last720d | 2025-01-12 | 0 | 14 | 1 | 6 | 9 | 35 |
+
+## Distribution status
+
+Reported by **129** distros on [repology.org](https://repology.org/project/multitail). **19** are ✅ on the latest upstream release, **85** are ⚠️ on an older version.
+
+| Distro | Version | Status |
+|--------|---------|--------|
+| Debian unstable | `7.1.5` | ⚠️ outdated |
+| Debian 14 | `7.1.5` | ⚠️ outdated |
+| Debian 13 | `7.1.5` | ⚠️ outdated |
+| Ubuntu 26.04 LTS | `7.1.5` | ⚠️ outdated |
+| Ubuntu 24.04 LTS | `6.5.0` | ⚠️ outdated |
+| Homebrew | `7.1.6` | ✅ latest |
+| Fedora rawhide | `7.1.5` | ⚠️ outdated |
+| Nix unstable | `7.1.6` | ✅ latest |
+| Void | `7.1.5` | ⚠️ outdated |
+| Alpine edge | `7.1.6` | ✅ latest |
+| openSUSE Tumbleweed | `6.5.0` | ⚠️ outdated |
 
 ## Improve this data
 
@@ -58,4 +76,4 @@ Install metadata for multitail lives in the [x-cmd/install](https://github.com/x
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/270101.yml` · 2027-01-01T06:42:56Z._
+_Snapshot: `data/card/270102.yml` · 2027-01-02T06:00:59Z._
